@@ -1,4 +1,7 @@
 
+##create while loop later so categories aren't finite
+##figure out gui
+##testing
 
 
 print("Revised Budget Tracker " \
@@ -14,7 +17,7 @@ e_array = []
 
 
 for x in range(5):
-    income_type = input("Income First. What type(s) of income?: \n")
+    income_type = input("What type(s) of income? (MAX 5): \n")
     i = float(input("How much money?"))
     income_array.append(income_type)
     i_array.append(i)
