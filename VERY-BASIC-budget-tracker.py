@@ -39,6 +39,7 @@ final_amount = sum(i_array)-sum(e_array)
 if final_amount < 0:
     
     print("You have 0 dollars left!")
+    print("Specifically, you are over budget by",final_amount,"dollars!")
 else:
     print("Your remaining budget is",final_amount,"dollars!")
 
