@@ -12,6 +12,7 @@ As it currently stands this is only a terminal program but I want to add...
     - continuous
 
 - A new, cleaner user interface
+
 - A graphical visual (like a pie-chart or bar graph) that provides the user information with which categories contributed the most (or least) to the final amount.
+
 - Ambiance / background music
-- Goals / feature where use can input items/things they are saving up towards (ex: vacation, new phone, etc)
